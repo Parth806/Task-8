@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Product Showcase - Premium Shop</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="light">
+
+  <header class="header">
+    <div class="header__brand">
+      <h1>✨ Premium Shop Collection</h1>
+      <p class="header__subtitle">Discover Amazing Products with Style</p>
+    </div>
+    <nav class="header__controls">
+      <div class="theme-selector">
+        <label for="themeSelect">Theme:</label>
+        <select id="themeSelect" class="theme-select">
+          <option value="light">Classic Light</option>
+          <option value="dark">Midnight Dark</option>
+          <option value="purple">Purple Dream</option>
+          <option value="forest">Forest Green</option>
+          <option value="neon">Neon Glow</option>
+          <option value="candy">Candy Pop</option>
+        </select>
+      </div>
+    </nav>
+  </header>
+
+  <section class="filters">
+    <div class="filters__container">
+      <h3>🔍 Browse Categories</h3>
+      <div class="filters__buttons">
+        <button class="filter-btn active" data-filter="all">🌟 All Products</button>
+        <button class="filter-btn" data-filter="digital">💾 Digital Downloads</button>
+        <button class="filter-btn" data-filter="physical">📦 Physical Items</button>
+        <button class="filter-btn" data-filter="subscription">🎯 Subscriptions</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="products" id="productContainer">
+    <!-- Products will be rendered here by JavaScript -->
+  </main>
+
+  <footer class="footer">
+    <p>© 2024 Premium Shop | Quality Products • Fast Delivery • Secure Shopping ✨</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
